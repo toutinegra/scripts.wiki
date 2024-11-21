@@ -1,3 +1,4 @@
+
 # Verifica se o usuário logado é Administrador ou o3cloud
 if ($env:UserName -ne "Administrador" -and $env:UserName -ne "o3cloud") {
     # Obtém a lista de processos ativos na sessão do usuário
